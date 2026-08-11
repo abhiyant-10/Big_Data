@@ -23,8 +23,3 @@ python scripts/generate_report.py
 
 On Windows, the pipeline uses `localCheckpoint()` instead of `checkpoint()` so it runs without a Hadoop/HDFS setup. On a cluster, swap to `checkpoint()` with an HDFS or S3 path.
 
-## Deliverables
-
-- `ASSIGNMENT_REPORT.docx` � written answers (Parts 1, 2, 3 explanations, Part 4)
-- `src/telemetry_pipeline.py` � PySpark implementation (Part 3)
-- `data/telemetry_batch.csv` � generated input dataset
